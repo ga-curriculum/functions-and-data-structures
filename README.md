@@ -15,7 +15,6 @@ By the end of this module, you will be able to:
 - Apply Pandas for basic data cleaning and transformation tasks  
 - Validate outputs using assertions and simple checks  
 - Refactor repetitive logic into reusable functions
-- Combine functions with lists and dictionaries to solve small, structured problems.  
 - Version reusable scripts using Git and GitHub  
 
 ---
@@ -152,8 +151,6 @@ git add .
 git commit -m "Add reusable data cleaning functions"
 ```
 Version control ensures your analytical logic remains transparent, traceable, and reproducible.
-
-A completed lab includes a documented Jupyter notebook demonstrating functions, lists, dictionaries, and iteration.
 
 ---
 ## Wrap-Up Reflection
