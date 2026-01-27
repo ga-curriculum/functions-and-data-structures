@@ -10,6 +10,7 @@ In this lab, you’ll build a small utility module with reusable Python function
 - Use Pandas inside functions for basic cleaning and summarising
 - Validate outputs using assertions
 - Refactor repetitive logic and version your work with Git
+- Combine functions with lists and dictionaries to solve small, structured problems.
 ---
 ## Exercise Overview
 You will work with a small structured dataset, clean and validate it using reusable functions, and prepare it for analysis.
@@ -21,6 +22,9 @@ You will work with a small structured dataset, clean and validate it using reusa
 3. Validate outputs with assertions.
 4. Refactor code into reusable helpers.
 5. Commit and push your work to GitHub.
+
+A completed lab includes a documented Jupyter notebook demonstrating functions, lists, dictionaries, and iteration.
+
 ---
 ## Additional Resources
 - Python Functions: https://docs.python.org/3/tutorial/controlflow.html#defining-functions
